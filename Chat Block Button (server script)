@@ -1,0 +1,9 @@
+local RS = game.ReplicatedStorage
+local event = RS.....
+local block = RS.....
+
+event.OnServerEvent:Connent(function(msg)
+    local clone = block:Clone()
+    clone.Parent = workspace
+    clone.SurfaceGui.TextLabel.Text = msg
+end)
