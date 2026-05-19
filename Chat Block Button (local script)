@@ -1,0 +1,14 @@
+local btn = script.Parent
+local event = game.ReplicatedStorge...
+local frame = 
+local framebtn = frame.FindFirstChild("TextButton")
+local text = frame.FindFirstChild("TextBox")
+
+btn.Clicked:Connect(function()
+    frame.visible = true
+end)
+
+
+framebtn.Clicked:Connect(function()
+    event.FireServer(text.Text)
+end)
